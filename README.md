@@ -4,8 +4,7 @@
 ## Contents
 - `OR_Project1.ipynb` — complete notebook (Parts A–E), already executed (outputs included).
 - `results/` — CSV tables (`nominal_validation`, `scalability_raw`, `scalability_summary`, `scalability_slopes`, `operational_sensitivity`) and `summary.json`.
-- `figures/` — PNG figures used in the report.
-- `report/` — `report.tex` / `report.pdf` (English report, no code) + generated tables and figures.
+- `report.pdf` (English report, no code) + generated tables and figures.
 - `AI_prompts.txt` — exact prompts used.
 
 ## Run
