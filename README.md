@@ -19,6 +19,3 @@ Scalability study: `Q = 458`, seeds `458, 459, 460, 461, 462`; instances generat
 
 ## Reference solver
 CVXPY + HiGHS (`highspy`), primal/dual feasibility tolerance 1e-9. Own algorithms: tolerance 1e-9.
-
-## Report
-`cd report && pdflatex report.tex` (run twice). Replace the GitHub placeholder in the footnote of the Overview by the real repository URL.
