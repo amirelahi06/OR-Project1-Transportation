@@ -1,0 +1,13 @@
+This PDF file contains the first project for the Operations Research (OR) course.
+Based on the problem statement, please create the corresponding notebook covering parts A through E. Include brief explanations as well; I will need these notes to write the final report in LaTeX. Maybe I use your help to create a report using tex.
+
+
+Let's proceed with the explanation of Part A. Zoom on the theory.
+
+Let's proceed with the explanation of Part B. Zoom on the theory.
+
+Let's proceed with the explanation of Part C. Zoom on the theory.
+
+Let's proceed with the explanation of Part D. Zoom on the theory.
+
+Let's proceed with the explanation of Part E. Zoom on the theory.
